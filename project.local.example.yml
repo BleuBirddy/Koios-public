@@ -1,0 +1,14 @@
+# Copy to project.local.yml and replace the two example settings before use.
+include: project.yml
+settings:
+  base:
+    DEVELOPMENT_TEAM: YOURTEAMID
+targets:
+  Koios:
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.my-koios
+  KoiosTests:
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.my-koios.tests

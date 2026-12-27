@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Koios's privacy manifest. Apple reads this at upload: it says what data
+  the app collects (none), whether it tracks (no), and why it uses the
+  system APIs that need a declared reason. The App Store privacy label
+  ("Data Not Collected") must match it.
+
+  Why each API is here (checked 2026-11-07, Koios plus the packages built
+  into it):
+  - UserDefaults, CA92.1 (data only this app reads and writes): reading
+    settings, library sort and filter, dismissed series suggestions;
+    Readium reads it once to migrate old reader preferences.
+  - File timestamps, C617.1 (files inside the app's own container):
+    comic pages are put in order by modification date
+    (ComicPageSource.swift); Readium's local web server and the unrar
+    library read the dates of book files Koios has already copied into
+    its own storage. Koios never reads dates of files in Files.
+  Add an entry here before using another required-reason API (system boot
+  time, disk space, active keyboards).
+
+  Not here on purpose: App Review notes. They go in App Store Connect
+  (see AppStore/ReviewNotes.md); this file has no field for them.
+-->
+<plist version="1.0">
+<dict>
+	<key>NSPrivacyTracking</key>
+	<false/>
+	<key>NSPrivacyTrackingDomains</key>
+	<array/>
+	<key>NSPrivacyCollectedDataTypes</key>
+	<array/>
+	<key>NSPrivacyAccessedAPITypes</key>
+	<array>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryUserDefaults</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>CA92.1</string>
+			</array>
+		</dict>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryFileTimestamp</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>C617.1</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>

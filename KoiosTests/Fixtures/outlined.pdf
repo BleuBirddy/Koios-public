@@ -1,0 +1,107 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Outlines 9 0 R /PageMode /UseOutlines >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R] /Count 6 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 15 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 16 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 17 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 18 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 19 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 20 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+9 0 obj
+<< /Type /Outlines /First 10 0 R /Last 13 0 R /Count 4 >>
+endobj
+10 0 obj
+<< /Title (Part One) /Parent 9 0 R /Next 13 0 R /First 11 0 R /Last 12 0 R /Count 2 /Dest [3 0 R /XYZ 0 792 0] >>
+endobj
+11 0 obj
+<< /Title (Chapter 1) /Parent 10 0 R /Next 12 0 R /A << /S /GoTo /D [4 0 R /XYZ 0 792 0] >> >>
+endobj
+12 0 obj
+<< /Title (Chapter 2) /Parent 10 0 R /Prev 11 0 R /Dest [6 0 R /Fit] >>
+endobj
+13 0 obj
+<< /Title (Epilogue) /Parent 9 0 R /Prev 10 0 R /A << /S /GoTo /D [8 0 R /Fit] >> >>
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+15 0 obj
+<< /Length 95 >>
+stream
+BT /F1 14 Tf 72 700 Td (Page 1 of the outlined book, with enough words to count as text.) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Length 95 >>
+stream
+BT /F1 14 Tf 72 700 Td (Page 2 of the outlined book, with enough words to count as text.) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Length 95 >>
+stream
+BT /F1 14 Tf 72 700 Td (Page 3 of the outlined book, with enough words to count as text.) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Length 95 >>
+stream
+BT /F1 14 Tf 72 700 Td (Page 4 of the outlined book, with enough words to count as text.) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Length 95 >>
+stream
+BT /F1 14 Tf 72 700 Td (Page 5 of the outlined book, with enough words to count as text.) Tj ET
+endstream
+endobj
+20 0 obj
+<< /Length 95 >>
+stream
+BT /F1 14 Tf 72 700 Td (Page 6 of the outlined book, with enough words to count as text.) Tj ET
+endstream
+endobj
+xref
+0 21
+0000000000 65535 f 
+0000000009 00000 n 
+0000000097 00000 n 
+0000000184 00000 n 
+0000000312 00000 n 
+0000000440 00000 n 
+0000000568 00000 n 
+0000000696 00000 n 
+0000000824 00000 n 
+0000000952 00000 n 
+0000001025 00000 n 
+0000001155 00000 n 
+0000001266 00000 n 
+0000001354 00000 n 
+0000001455 00000 n 
+0000001526 00000 n 
+0000001672 00000 n 
+0000001818 00000 n 
+0000001964 00000 n 
+0000002110 00000 n 
+0000002256 00000 n 
+trailer
+<< /Size 21 /Root 1 0 R >>
+startxref
+2402
+%%EOF
